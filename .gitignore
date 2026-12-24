@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+
+# original photo, not used by the site
+6154303882083898926.jpg
