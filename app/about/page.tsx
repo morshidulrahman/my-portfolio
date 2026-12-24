@@ -13,7 +13,7 @@ export default function About() {
           <h1 className="big xl">Studied plants,<br />grew <em data-mark="box">software.</em></h1>
           <p className="lead">I’m {site.name}, a full-stack developer in Dhaka. I finished a botany degree and taught myself to code along the way. Today I build commerce tools at SeloraX, and an ERP, chat apps and a hiring marketplace at RemoteIntegrity.</p>
         </div>
-        <img src="/img/about.webp" width={1200} height={1500} alt={`${site.name} leaning on a rock by the sea`} />
+        <img src="/img/about.webp" width={1089} height={1361} alt={`${site.name}, smiling, in a navy blazer and white shirt`} />
       </section>
       <Stats />
       <Marquee items={marquee} />

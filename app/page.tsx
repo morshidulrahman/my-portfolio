@@ -13,7 +13,7 @@ export default function Home() {
       <section className="hero" data-hero>
         <div className="stage">
           <p className="word" aria-hidden="true">{[...'Morshidul'].map((l, i) => <span key={i}>{l}</span>)}</p>
-          <img className="me" src="/img/portrait.webp" width={1200} height={2160} alt={`${site.name}, portrait`} fetchPriority="high" />
+          <img className="me" src="/img/portrait.webp" width={1089} height={1282} alt={`${site.name}, portrait`} fetchPriority="high" />
           <div className="herol">
             <Tag>full-stack developer · dhaka</Tag>
             <h1>I <span data-mark="ring">model</span> it.<br />I build it.<br /><em>I ship it.</em></h1>
