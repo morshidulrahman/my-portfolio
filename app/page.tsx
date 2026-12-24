@@ -80,13 +80,13 @@ export default function Home() {
         <div className="pin">
           <div className="wrap railhead">
             <div><Tag n="02">selected work</Tag><h2 className="big"><span data-mark="box">Work people<br /><em>log in to.</em></span></h2></div>
-            <div className="railnote"><p>Eight products from the last three years, built with teams at SeloraX, RemoteIntegrity and Programming Hero.</p><i /></div>
+            <div className="railnote"><p>{projects.length} products from the last three years, most of them built with teams at SeloraX and RemoteIntegrity.</p><i /></div>
           </div>
           <div className="track" data-track>
             {projects.map((p, i) => (
               <Link key={p.slug} href={`/work/${p.slug}/`} className="card" style={{ '--k': p.color } as CSSProperties}>
                 <span className="shot"><img src={`/img/${p.slug}.webp`} width={1600} height={1200} alt="" loading={i > 2 ? 'lazy' : undefined} /></span>
-                <span className="ct"><b>0{i + 1}</b><strong>{p.title}</strong><small>{p.year}</small></span>
+                <span className="ct"><b>{String(i + 1).padStart(2, '0')}</b><strong>{p.title}</strong><small>{p.year}</small></span>
                 <span className="cl">{p.line}</span>
                 <Chips items={p.tags} />
               </Link>

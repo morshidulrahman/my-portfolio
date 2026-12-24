@@ -19,7 +19,7 @@ export default function WorkGrid() {
         {shown.map((p) => (
           <Link key={p.slug} href={`/work/${p.slug}/`} className="card" style={{ '--k': p.color } as CSSProperties}>
             <span className="shot"><img src={`/img/${p.slug}.webp`} width={1600} height={1200} alt="" /></span>
-            <span className="ct"><b>0{projects.indexOf(p) + 1}</b><strong>{p.title}</strong><small>{p.kind} · {p.year}</small></span>
+            <span className="ct"><b>{String(projects.indexOf(p) + 1).padStart(2, '0')}</b><strong>{p.title}</strong><small>{p.kind} · {p.year}</small></span>
             <span className="cl">{p.line}</span>
           </Link>
         ))}

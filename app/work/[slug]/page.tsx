@@ -22,7 +22,7 @@ export default async function Case({ params }: Props) {
   if (i < 0) notFound();
   const p = projects[i];
   const next = projects[(i + 1) % projects.length];
-  const store = apps.find((a) => a.href === `/work/${p.slug}/` && a.play);
+  const stores = apps.filter((a) => a.href === `/work/${p.slug}/` && a.play);
   return (
     <article className="page wrap case" style={{ '--k': p.color } as CSSProperties}>
       <Tag>{p.kind.toLowerCase()} · {p.year}</Tag>
@@ -33,11 +33,12 @@ export default async function Case({ params }: Props) {
         <div><dt>My role</dt><dd>{p.role}</dd></div>
         {p.commits && <div><dt>My commits</dt><dd>{p.commits}</dd></div>}
         {p.live && <div><dt>Live</dt><dd><a href={p.live}>{p.live.replace('https://', '')} ↗</a></dd></div>}
-        {store && <div><dt>Get the app</dt><dd><a href={store.play}>Google Play ↗</a>{store.ios && <> · <a href={store.ios}>App Store ↗</a></>}</dd></div>}
+        {stores.map((a) => <div key={a.t}><dt>{a.t}</dt><dd><a href={a.play} aria-label={`${a.t} on Google Play`}>Google Play ↗</a>{a.ios && <> · <a href={a.ios} aria-label={`${a.t} on the App Store`}>App Store ↗</a></>}</dd></div>)}
       </dl>
-      <img className="cover" src={`/img/${p.slug}.webp`} width={1600} height={1200} alt={`Illustration of ${p.title} with sample data`} />
+      <img className="cover" src={`/img/${p.slug}.webp`} width={1600} height={1200} alt={p.real ? `${p.title} home page on a laptop and a phone` : `Illustration of ${p.title} with sample data`} />
+      {p.live && <div className="btns visit"><Btn href={p.live}>Visit live site</Btn></div>}
       <p className="about">{p.about}</p>
-      <h2 className="mid">What I worked on</h2>
+      <h2 className="mid">{p.heading ?? 'What I worked on'}</h2>
       <div className="did">{p.did.map((d) => <section key={d.t} className="fill" data-reveal><h3>{d.t}</h3><p>{d.d}</p></section>)}</div>
       <h2 className="mid">Built with</h2>
       <dl className="stack">{Object.entries(p.stack).map(([k, v]) => <div key={k} className="fill"><dt>{k}</dt><dd><Chips items={v} /></dd></div>)}</dl>

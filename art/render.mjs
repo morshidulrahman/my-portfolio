@@ -8,7 +8,7 @@ import { promisify } from 'node:util';
 const run = promisify(execFile);
 const root = path.resolve(import.meta.dirname, '..');
 const chrome = process.env.CHROME ?? '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
-const all = ['selorax-storefront', 'remoteintegrity-erp', 'fruum', 'ri-channel', 'selorax-admin', 'page-builder', 'xmeet', 'babel-forge', 'apps', 'stack', 'og'];
+const all = ['selorax-storefront', 'remoteintegrity-erp', 'fruum', 'ri-channel', 'selorax-admin', 'xchat', 'xcall', 'japan-tour', 'nexora', 'nextgen-gadget', 'bismillah-metal', 'page-builder', 'xmeet', 'babel-forge', 'apps', 'stack', 'og'];
 const names = process.argv.length > 2 ? process.argv.slice(2) : all;
 const tmp = mkdtempSync(path.join(tmpdir(), 'art-'));
 
