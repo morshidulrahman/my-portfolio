@@ -9,8 +9,8 @@ export const site = {
   phone: '+880 1580 381362',
   github: 'https://github.com/morshidulrahman',
   linkedin: 'https://www.linkedin.com/in/morshidulrahman/',
-  /** Change this once the site has its final address. */
-  url: 'https://morshidul-portfolio.netlify.app',
+  /** Used for link previews. */
+  url: 'https://morshidulrahman.vercel.app',
   note: 'Based in Dhaka, working worldwide',
 };
 
@@ -23,7 +23,7 @@ export const stats = [
 ];
 
 export const marquee = [
-  'React', 'Next.js', 'TypeScript', 'Node.js', 'React Native', 'MongoDB', 'PostgreSQL', 'Socket.io', 'Stripe', 'AI tooling',
+  'React', 'Next.js', 'TypeScript', 'Node.js', 'React Native', 'MongoDB', 'PostgreSQL', 'Socket.io', 'Stripe', 'GSAP', 'Framer Motion', 'AI tooling',
 ];
 
 export const process = [
@@ -36,6 +36,7 @@ export const process = [
 export const services = [
   { t: 'Web applications', s: 'React and Next.js, from storefront to back office.', d: 'Dashboards, marketplaces, online stores and internal tools. Server rendering where search matters, and a fast client where people work all day.', tags: ['React', 'Next.js', 'TypeScript', 'Tailwind', 'Redux Toolkit', 'TanStack Query'] },
   { t: 'APIs & databases', s: 'Node services that hold up in production.', d: 'REST APIs in Express, relational and document databases, background jobs, role permissions and file storage.', tags: ['Node.js', 'Express', 'Prisma', 'MongoDB', 'PostgreSQL', 'MySQL', 'Redis'] },
+  { t: 'Animation & motion', s: 'Movement that helps people follow the page.', d: 'Page transitions, scroll effects, smooth scrolling, hover states, animated menus and dialogs. It stays quick on phones and switches off for people who ask for less motion.', tags: ['GSAP', 'Framer Motion', 'Lenis', 'Three.js', 'Reanimated', 'CSS'] },
   { t: 'Mobile apps', s: 'One codebase for iOS and Android.', d: 'React Native with Expo: push notifications, offline storage, uploads and store releases. Kotlin when the job needs native Android.', tags: ['React Native', 'Expo', 'Reanimated', 'Kotlin'] },
   { t: 'Real-time & chat', s: 'Messages, presence and live updates.', d: 'Channels, threads, direct messages, typing indicators, calls and notifications over Socket.io, on web and phone.', tags: ['Socket.io', 'WebRTC', 'Push', 'TipTap'] },
   { t: 'Payments & AI features', s: 'Subscriptions, invoices and useful AI.', d: 'Stripe checkout, renewals and invoices. AI summaries, page generation and MCP tools that sit inside the product.', tags: ['Stripe', 'OpenAI', 'Gemini', 'Ollama', 'MCP'] },
@@ -68,10 +69,11 @@ export const education = [
 ];
 
 export const toolbox: Record<string, string[]> = {
-  Frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Redux Toolkit', 'TanStack Query', 'Mantine', 'TipTap', 'Framer Motion'],
+  Frontend: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Redux Toolkit', 'TanStack Query', 'Mantine', 'TipTap'],
+  Animation: ['GSAP', 'Framer Motion', 'Lenis', 'Three.js', 'Reanimated', 'CSS animation'],
   Backend: ['Node.js', 'Express', 'Socket.io', 'JWT', 'Zod', 'BullMQ', 'Nodemailer', 'REST APIs'],
   Data: ['MongoDB', 'Mongoose', 'PostgreSQL', 'MySQL', 'Prisma', 'Redis', 'Firebase'],
-  Mobile: ['React Native', 'Expo', 'Reanimated', 'FlashList', 'Kotlin', 'Jetpack Compose'],
+  Mobile: ['React Native', 'Expo', 'FlashList', 'Kotlin', 'Jetpack Compose'],
   'AI & payments': ['OpenAI API', 'Gemini', 'Ollama', 'MCP', 'Stripe', 'Airwallex'],
   Delivery: ['Docker', 'AWS S3', 'Cognito', 'Git', 'GitHub', 'Vercel', 'Netlify'],
 };

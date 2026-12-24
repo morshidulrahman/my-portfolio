@@ -121,7 +121,7 @@ export default function Home() {
 
       <section className="serv wrap">
         <Tag n="05">what i do</Tag>
-        <h2 className="big" data-reveal>Five things,<br /><em data-mark="line">front to back.</em></h2>
+        <h2 className="big" data-reveal>Six things,<br /><em data-mark="line">front to back.</em></h2>
         {services.map((s, i) => (
           <details key={s.t} name="services">
             <summary className="fill"><small>0{i + 1}</small><h3>{s.t}</h3><span>{s.s}</span><i aria-hidden="true" /></summary>

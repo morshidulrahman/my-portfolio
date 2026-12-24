@@ -8,7 +8,7 @@ Next.js static site: home, work, project pages, about, contact.
     npm run dev       # http://localhost:3000
     npm run build     # writes the finished site to /out
 
-Deploy: upload `out/` to Netlify, or connect the repo with build command `npm run build` and publish directory `out`.
+Live at https://morshidulrahman.vercel.app (Vercel). The build writes a static site to `out/`.
 
 - Text, jobs, contact details: `data/site.ts`
 - Projects: `data/projects.ts`

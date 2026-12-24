@@ -19,8 +19,9 @@ export const projects: Project[] = [
       { t: 'Products and stock', d: 'AI-assisted product import, variants, custom fields and inventory levels.' },
       { t: 'Customers', d: 'Segments, order sources, courier success rates and a review manager.' },
       { t: 'Permissions', d: 'System roles, an orders-only mode and grants that can only come from presets.' },
+      { t: 'Motion', d: 'An animated avatar stack showing who is online, and an animated onboarding flow, both in Framer Motion.' },
     ],
-    stack: { Web: ['Next.js', 'React', 'Mantine', 'TanStack Table'], API: ['Node.js', 'Express', 'BullMQ', 'node-cron'], Data: ['Prisma', 'MySQL', 'Redis'] },
+    stack: { Web: ['Next.js', 'React', 'Mantine', 'TanStack Table', 'Framer Motion'], API: ['Node.js', 'Express', 'BullMQ', 'node-cron'], Data: ['Prisma', 'MySQL', 'Redis'] },
   },
   {
     slug: 'xchat', title: 'XChat', year: '2026', kind: 'AI', color: '#8f9bff',
@@ -84,8 +85,9 @@ export const projects: Project[] = [
       { t: 'Bookings', d: 'Booking pages with availability, buffers and limits, Google Calendar sync and a bot that records meetings.' },
       { t: 'Academy', d: 'Courses, quizzes, reviews and certificates, with reading time and quiz time tracked for each learner.' },
       { t: 'AI summaries', d: 'Short summaries for meetings, companies, contacts, deals and tasks, using models served through Ollama.' },
+      { t: 'Motion', d: 'Dialogs, menus and side panels in the chat open with a soft spring and stay still for people who ask for less motion.' },
     ],
-    stack: { Web: ['React', 'Vite', 'Tailwind', 'TipTap', 'dnd-kit'], API: ['Node.js', 'Express', 'Socket.io', 'Zod'], Data: ['MongoDB', 'AWS S3'], AI: ['Ollama', 'Groq'] },
+    stack: { Web: ['React', 'Vite', 'Tailwind', 'Framer Motion', 'TipTap', 'dnd-kit'], API: ['Node.js', 'Express', 'Socket.io', 'Zod'], Data: ['MongoDB', 'AWS S3'], AI: ['Ollama', 'Groq'] },
   },
   {
     slug: 'fruum', title: 'Fruum', year: '2025 — now', kind: 'Platform', color: '#6fe0a4',
